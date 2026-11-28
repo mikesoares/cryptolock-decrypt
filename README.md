@@ -72,6 +72,15 @@ filename into `--out`. Useful flags:
   search (default 4096). Keeps large wordlist runs fast; the full file is
   only decrypted in full once the right password is found.
 
+## Screenshots
+
+The original Crypto-Lock tool's actual UI (run under Wine, for reference —
+not required to use this tool):
+
+| Password prompt | Unlocked |
+|---|---|
+| ![Crypto-Lock password prompt](screenshots/password-prompt.png) | ![Crypto-Lock unlocked dialog](screenshots/unlocked.png) |
+
 ## Credits
 
 - **JCALG1** is Jeremy Collake's compression algorithm. The decompressor in
